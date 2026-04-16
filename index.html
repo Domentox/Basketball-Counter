@@ -1,0 +1,39 @@
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <title>Basketball Counter App by Domento</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="container2">
+                <div>
+                    <h3>HOME</h3>
+                    <p id="scoreHome">0</p>
+                    <div class="btnContainer">
+                        <button onclick="p1Home()">+1</button>
+                        <button onclick="p2Home()">+2</button>
+                        <button onclick="p3Home()">+3</button>
+                    </div>
+                    <label>Matchpoints:</label>
+                    <h4 id="matchpointshome">0</h4>
+                </div>
+                <div>
+                    <h3>GUEST</h3>
+                    <p id="scoreGuest">0</p>
+                    <div class="btnContainer">
+                        <button onclick="p1Guest()">+1</button>
+                        <button onclick="p2Guest()">+2</button>
+                        <button onclick="p3Guest()">+3</button>
+                    </div>
+                    <label>Matchpoints:</label>
+                    <h4 id="matchpointsguest">0</h4>
+                </div>
+            </div>
+            <div>
+                <button id="resetBtn" onclick="resetGame()">Reset</button>
+                <h4 id="winnerText">The Winner Team is:</h4>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
